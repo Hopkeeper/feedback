@@ -3,9 +3,3 @@ contact_links:
   - name: Question or idea
     url: https://github.com/Hopkeeper/feedback/discussions
     about: Ask how something works or share an idea that is not a full request yet.
-  - name: Report a security problem
-    url: https://github.com/Hopkeeper/feedback/security/policy
-    about: Do not open a public issue for a vulnerability. Report it in private instead.
-  - name: Write to support
-    url: mailto:contact@hopkeeper.app
-    about: For anything you would rather not post in public.
